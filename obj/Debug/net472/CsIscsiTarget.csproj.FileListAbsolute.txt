@@ -1,0 +1,10 @@
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget.csproj.AssemblyReference.cache
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget.AssemblyInfoInputs.cache
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget.AssemblyInfo.cs
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget.csproj.CoreCompileInputs.cache
+C:\Users\mamun\Desktop\CsIscsiTarget472\bin\Debug\net472\CsIscsiTarget472.exe.config
+C:\Users\mamun\Desktop\CsIscsiTarget472\bin\Debug\net472\CsIscsiTarget472.exe
+C:\Users\mamun\Desktop\CsIscsiTarget472\bin\Debug\net472\CsIscsiTarget472.pdb
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget472.exe
+C:\Users\mamun\Desktop\CsIscsiTarget472\obj\Debug\net472\CsIscsiTarget472.pdb
